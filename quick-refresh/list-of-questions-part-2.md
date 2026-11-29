@@ -274,6 +274,8 @@ description: Two Pointers etc
 
 3608 [https://leetcode.com/problems/minimum-time-for-k-connected-components/description/](https://leetcode.com/problems/minimum-time-for-k-connected-components/description/)
 
+3613 [https://leetcode.com/problems/minimize-maximum-component-cost/description/](https://leetcode.com/problems/minimize-maximum-component-cost/description/)
+
 ### Disjointed Union Find
 
 827 [https://leetcode.com/problems/making-a-large-island/description/](https://leetcode.com/problems/making-a-large-island/description/)
