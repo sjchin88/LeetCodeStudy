@@ -56,6 +56,8 @@
 
 3548 [https://leetcode.com/problems/equal-sum-grid-partition-ii/description/](https://leetcode.com/problems/equal-sum-grid-partition-ii/description/)
 
+3640 [https://leetcode.com/problems/trionic-array-ii/description/](https://leetcode.com/problems/trionic-array-ii/description/)
+
 ## Recursion
 
 247 . [https://leetcode.com/problems/strobogrammatic-number-ii/description/](https://leetcode.com/problems/strobogrammatic-number-ii/description/)

@@ -376,6 +376,10 @@ To continue
 
 3315 [https://leetcode.com/problems/construct-the-minimum-bitwise-array-ii/description/](https://leetcode.com/problems/construct-the-minimum-bitwise-array-ii/description/)
 
+3630 [https://leetcode.com/problems/partition-array-for-maximum-xor-and-and/description/](https://leetcode.com/problems/partition-array-for-maximum-xor-and-and/description/)
+
+3644 max is only solution [https://leetcode.com/problems/maximum-k-to-sort-a-permutation/description/](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/description/)
+
 ### Bit Mask
 
 3003 [https://leetcode.com/problems/maximize-the-number-of-partitions-after-operations/description/](https://leetcode.com/problems/maximize-the-number-of-partitions-after-operations/description/)&#x20;
@@ -387,6 +391,8 @@ To continue
 3444 [https://leetcode.com/problems/minimum-increments-for-target-multiples-in-an-array/description/](https://leetcode.com/problems/minimum-increments-for-target-multiples-in-an-array/description/)
 
 3595 [https://leetcode.com/problems/once-twice/description/](https://leetcode.com/problems/once-twice/description/)
+
+3670 [https://leetcode.com/problems/maximum-product-of-two-integers-with-no-common-bits/description/](https://leetcode.com/problems/maximum-product-of-two-integers-with-no-common-bits/description/)
 
 ### Gray Code
 
@@ -491,6 +497,10 @@ To continue
 3387 [https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions/description/](https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions/description/)
 
 3568 [https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/description/](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/description/)
+
+3629 [https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/description/](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/description/)
+
+3666 [https://leetcode.com/problems/minimum-operations-to-equalize-binary-string/description/](https://leetcode.com/problems/minimum-operations-to-equalize-binary-string/description/)
 
 ### Bidectional BFS
 
@@ -670,6 +680,10 @@ Unnecessary Hard
 3566 [https://leetcode.com/problems/partition-array-into-two-equal-product-subsets/description/](https://leetcode.com/problems/partition-array-into-two-equal-product-subsets/description/)
 
 3593 [https://leetcode.com/problems/minimum-increments-to-equalize-leaf-paths/description/](https://leetcode.com/problems/minimum-increments-to-equalize-leaf-paths/description/)
+
+3646 [https://leetcode.com/problems/next-special-palindrome-number/description/](https://leetcode.com/problems/next-special-palindrome-number/description/)
+
+3669 [https://leetcode.com/problems/balanced-k-factor-decomposition/description/](https://leetcode.com/problems/balanced-k-factor-decomposition/description/)
 
 ### Rerooting
 
@@ -885,9 +899,19 @@ Unnecessary Hard
 
 3604 [https://leetcode.com/problems/minimum-time-to-reach-destination-in-directed-graph/description/](https://leetcode.com/problems/minimum-time-to-reach-destination-in-directed-graph/description/)
 
+3620 [https://leetcode.com/problems/network-recovery-pathways/description/](https://leetcode.com/problems/network-recovery-pathways/description/)
+
+3650 [https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/description/](https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/description/)
+
+### Erdős–Gallai Theorem
+
+3656 [https://leetcode.com/problems/determine-if-a-simple-graph-exists/description/](https://leetcode.com/problems/determine-if-a-simple-graph-exists/description/)
+
 ### Eulerian Path
 
 2097 [https://leetcode.com/problems/valid-arrangement-of-pairs/description/](https://leetcode.com/problems/valid-arrangement-of-pairs/description/)&#x20;
+
+
 
 ### Floyd-Warshall
 
@@ -1209,6 +1233,10 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 
 3511 Prefix sum + [https://leetcode.com/problems/make-a-positive-array/description/](https://leetcode.com/problems/make-a-positive-array/description/)
 
+3664 [https://leetcode.com/problems/two-letter-card-game/description/](https://leetcode.com/problems/two-letter-card-game/description/)&#x20;
+
+3680 [https://leetcode.com/problems/generate-schedule/description/](https://leetcode.com/problems/generate-schedule/description/)
+
 ### Hash
 
 1072 [https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/description/](https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/description/)
@@ -1501,6 +1529,8 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 
 3260 number theory [https://leetcode.com/problems/find-the-largest-palindrome-divisible-by-k/description/](https://leetcode.com/problems/find-the-largest-palindrome-divisible-by-k/description/)
 
+3649 [https://leetcode.com/problems/number-of-perfect-pairs/description/](https://leetcode.com/problems/number-of-perfect-pairs/description/)
+
 ### Fast Fourier Transform
 
 3549 [https://leetcode.com/problems/multiply-two-polynomials/description/](https://leetcode.com/problems/multiply-two-polynomials/description/)
@@ -1567,13 +1597,17 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 
 3464 [https://leetcode.com/problems/maximize-the-distance-between-points-on-a-square/description/](https://leetcode.com/problems/maximize-the-distance-between-points-on-a-square/description/)
 
-3588 [https://leetcode.com/problems/find-maximum-area-of-a-triangle/description/](https://leetcode.com/problems/find-maximum-area-of-a-triangle/description/)
+3588 [https://leetcode.com/problems/find-maximum-area-of-a-triangle/description/](https://leetcode.com/problems/find-maximum-area-of-a-triangle/description/)&#x20;
+
+3625 [https://leetcode.com/problems/count-number-of-trapezoids-ii/description/](https://leetcode.com/problems/count-number-of-trapezoids-ii/description/)
 
 ### Inclusion Exclusion
 
 3116 [https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/description/](https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/description/)&#x20;
 
 3312 [https://leetcode.com/problems/sorted-gcd-pair-queries/description/](https://leetcode.com/problems/sorted-gcd-pair-queries/description/)
+
+3671 [https://leetcode.com/problems/sum-of-beautiful-subsequences/description/](https://leetcode.com/problems/sum-of-beautiful-subsequences/description/)
 
 ### Matrix
 
@@ -1781,6 +1815,10 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 
 3578 [https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/description/](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/description/)
 
+3660 [https://leetcode.com/problems/jump-game-ix/description/](https://leetcode.com/problems/jump-game-ix/description/)
+
+3676 [https://leetcode.com/problems/count-bowl-subarrays/description/](https://leetcode.com/problems/count-bowl-subarrays/description/)
+
 ## Named Algorithms&#x20;
 
 ### Hungarian Algorithm (Assignment)
@@ -1911,6 +1949,8 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 
 3422 [https://leetcode.com/problems/minimum-operations-to-make-subarray-elements-equal/description/](https://leetcode.com/problems/minimum-operations-to-make-subarray-elements-equal/description/)
 
+3639 [https://leetcode.com/problems/minimum-time-to-activate-string/description/](https://leetcode.com/problems/minimum-time-to-activate-string/description/)
+
 ## Points Operation (2D Map)
 
 447 . Distance hashing & Combo [https://leetcode.com/problems/number-of-boomerangs/description/](https://leetcode.com/problems/number-of-boomerangs/description/)
@@ -1994,6 +2034,8 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 3284 [https://leetcode.com/problems/sum-of-consecutive-subarrays/description/](https://leetcode.com/problems/sum-of-consecutive-subarrays/description/)&#x20;
 
 3540 [https://leetcode.com/problems/minimum-time-to-visit-all-houses/description/](https://leetcode.com/problems/minimum-time-to-visit-all-houses/description/)
+
+3652 [https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/description/](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/description/)
 
 ### Prefix\_Suffix array
 
@@ -2127,6 +2169,10 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 
 3605 [https://leetcode.com/problems/minimum-stability-factor-of-array/description/](https://leetcode.com/problems/minimum-stability-factor-of-array/description/)
 
+3624 [https://leetcode.com/problems/number-of-integers-with-popcount-depth-equal-to-k-ii/description/](https://leetcode.com/problems/number-of-integers-with-popcount-depth-equal-to-k-ii/description/)
+
+3655 [https://leetcode.com/problems/xor-after-range-multiplication-queries-ii/description/](https://leetcode.com/problems/xor-after-range-multiplication-queries-ii/description/)
+
 ### Binary Index Tree / Fenwick Tree
 
 308 . [https://leetcode.com/problems/range-sum-query-2d-mutable/description/](https://leetcode.com/problems/range-sum-query-2d-mutable/description/)
@@ -2168,6 +2214,10 @@ BFS -> Greedy [https://leetcode.com/problems/jump-game-ii/submissions/1928507312
 2836 [https://leetcode.com/problems/maximize-value-of-function-in-a-ball-passing-game/description/](https://leetcode.com/problems/maximize-value-of-function-in-a-ball-passing-game/description/)
 
 3585 [https://leetcode.com/problems/find-weighted-median-node-in-tree/description/](https://leetcode.com/problems/find-weighted-median-node-in-tree/description/)
+
+### Mo's Algorithm
+
+3636 [https://leetcode.com/problems/threshold-majority-queries/description/](https://leetcode.com/problems/threshold-majority-queries/description/)
 
 ## Simulation
 

@@ -116,6 +116,8 @@ description: Two Pointers etc
 
 3420 [https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/description/](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/description/)
 
+3672 maxheap [https://leetcode.com/problems/sum-of-weighted-modes-in-subarrays/description/](https://leetcode.com/problems/sum-of-weighted-modes-in-subarrays/description/)
+
 ### Line Sweep
 
 3394 [https://leetcode.com/problems/check-if-grid-can-be-cut-into-sections/description/](https://leetcode.com/problems/check-if-grid-can-be-cut-into-sections/description/)&#x20;
@@ -213,6 +215,8 @@ description: Two Pointers etc
 3590 [https://leetcode.com/problems/kth-smallest-path-xor-sum/description/](https://leetcode.com/problems/kth-smallest-path-xor-sum/description/)&#x20;
 
 3597 [https://leetcode.com/problems/partition-string/description/](https://leetcode.com/problems/partition-string/description/)
+
+3632 [https://leetcode.com/problems/subarrays-with-xor-at-least-k/description/](https://leetcode.com/problems/subarrays-with-xor-at-least-k/description/)
 
 
 

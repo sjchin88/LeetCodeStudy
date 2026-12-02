@@ -468,6 +468,14 @@
 
 3603 [https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-ii/description/](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-ii/description/)
 
+3651 [https://leetcode.com/problems/minimum-cost-path-with-teleportations/description/](https://leetcode.com/problems/minimum-cost-path-with-teleportations/description/)
+
+3654 [https://leetcode.com/problems/minimum-sum-after-divisible-sum-deletions/description/](https://leetcode.com/problems/minimum-sum-after-divisible-sum-deletions/description/)&#x20;
+
+3661 [https://leetcode.com/problems/maximum-walls-destroyed-by-robots/description/](https://leetcode.com/problems/maximum-walls-destroyed-by-robots/description/)
+
+3665 [https://leetcode.com/problems/twisted-mirror-path-count/description/](https://leetcode.com/problems/twisted-mirror-path-count/description/)
+
 ### Bitmasking
 
 1434 Use bitmasking [https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/description/](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/description/)
@@ -499,6 +507,8 @@
 3530 [https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/)&#x20;
 
 3533 [https://leetcode.com/problems/concatenated-divisibility/description/](https://leetcode.com/problems/concatenated-divisibility/description/)
+
+3615 [https://leetcode.com/problems/longest-palindromic-path-in-graph/description/](https://leetcode.com/problems/longest-palindromic-path-in-graph/description/)
 
 ### Coin DP
 
@@ -554,6 +564,10 @@
 
 3519 [https://leetcode.com/problems/count-numbers-with-non-decreasing-digits/description/](https://leetcode.com/problems/count-numbers-with-non-decreasing-digits/description/)
 
+3621 [https://leetcode.com/problems/number-of-integers-with-popcount-depth-equal-to-k-i/description/](https://leetcode.com/problems/number-of-integers-with-popcount-depth-equal-to-k-i/description/)
+
+3677 [https://leetcode.com/problems/count-binary-palindromic-numbers/description/](https://leetcode.com/problems/count-binary-palindromic-numbers/description/)
+
 ### Knacksack
 
 
@@ -577,6 +591,8 @@
 3592 [https://leetcode.com/problems/inverse-coin-change/description/](https://leetcode.com/problems/inverse-coin-change/description/)
 
 3610 [https://leetcode.com/problems/minimum-number-of-primes-to-sum-to-target/description/](https://leetcode.com/problems/minimum-number-of-primes-to-sum-to-target/description/)
+
+3647 [https://leetcode.com/problems/maximum-weight-in-two-bags/description/](https://leetcode.com/problems/maximum-weight-in-two-bags/description/)
 
 ### Longest Common Subsequence
 
